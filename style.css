@@ -13,11 +13,14 @@ body {
     align-items: center;
 }
 h1 {
-    margin-bottom: 1.5rem;
+    width: max-content;
 }
 header {
     width: 100%;
     text-align: start;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 main {
     width: 100%;
@@ -54,4 +57,41 @@ main {
 }
 a {
     text-decoration: none;
+    color: white;
+}
+a:visited {
+    color: white;
+}
+.cartIMG {
+    width: 50px;
+}
+#cart-button {
+
+}
+#cart-products {
+    width: 250px;
+    position: relative;
+    border: 1px black solid;
+    border-radius: .5rem;
+    height: 21px;
+    top: 16px;
+    background-color: white;
+}
+.hide {
+    display: none;
+}
+#cart-products::before {
+    content: '';
+    border: transparent solid 16px;
+    border-bottom: solid black 16px;
+    position: relative;
+    top: -36px;
+    left: 207px;
+    z-index: 1;
+    height: 10px;
+}
+.cart {
+    display: flex;
+    align-items: end;
+    flex-direction: column;
 }

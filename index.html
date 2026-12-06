@@ -7,12 +7,21 @@
     <link rel="stylesheet" href="style.css">
     <script defer src="script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <h1>NeScam Marketplace</h1>
+
+        <div class="cart">
+            <button id="cart-button" onclick="openCart()">
+                <img class="cartIMG" src="img/cart-shopping-solid-full.svg" alt="">
+            </button>
+            <div id="cart-products" class="hide">
+                Card is empty
+            </div>
+        </div>
     </header>
     <main>
         <div class="container">
