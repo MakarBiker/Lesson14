@@ -14,6 +14,7 @@ function drawCards(data) {
             <h2 class="productTitle">${element.title}</h2>
             <img class="productPhoto" src="${element.photoUrl}">
             <p class="productPrice">${element.price}</p>
+            <a href="seller.html?id=${element.id}">посилання на продавця</a>
             <a href="#"><div class="buy">Buy</div></a>
         </div>
     `).join("")
